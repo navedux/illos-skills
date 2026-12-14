@@ -1,8 +1,8 @@
-# Illos skills
+# Illos skills: illustrations for Claude Code, Cursor and Codex
 
 [![mcptry](https://mcptry.com/badge/dev.illos/illos)](https://mcptry.com/servers/dev.illos/illos) [![Illos illustrations MCP server](https://mcprush.com/badge/illos-illustrations-mcp/compact.svg)](https://mcprush.com/to/illos-illustrations-mcp?ref=badge) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/navedux/illos-skills) [![Illos illustrations MCP connector: tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/dev.illos/illos/badges/score.svg)](https://glama.ai/mcp/connectors/dev.illos/illos)
 
-Animated SVG illustrations for your website or app, added by your coding agent. This repo has a free skill and the Illos MCP server, packaged for Claude Code, Cursor, Codex and any agent that reads `SKILL.md` folders.
+A Claude Code skill for illustrations, also for Cursor, Codex and any agent that reads `SKILL.md` folders. Your coding agent adds animated SVG illustrations to your website or app, in one style across every page. This repo has the free skill and the Illos MCP server.
 
 [Illos.dev](https://illos.dev) makes animated SVG illustrations for product and developer sites, in Shader, HUD, Isometric, Interface and Cybernetics styles, each in light and dark. A free set is free for commercial use, with no account and no credit. Illos Pro adds the full library and skills that draw new illustrations on-style.
 
@@ -36,7 +36,7 @@ npx skills add navedux/illos-skills
 
 ### The MCP server on its own
 
-`https://illos.dev/mcp` (Streamable HTTP, no sign-in) gives any MCP client three tools: `find_illustrations`, `get_illustration` and `list_themes`.
+`https://illos.dev/mcp` (Streamable HTTP, no sign-in) gives any MCP client five tools: `find_illustrations`, `get_illustration` and `list_themes` for illustrations, and `find_resources` and `get_resource` for templates, blocks, components and skills.
 
 ```bash
 claude mcp add --transport http illos https://illos.dev/mcp
