@@ -1,0 +1,61 @@
+/*
+  The colours of the Illos illustrations, for a site with its own light and dark. Copy this into the site's stylesheet
+  and change .dark to the selector the site uses. For a site that follows the visitor's system, put the second block
+  inside @media (prefers-color-scheme: dark) { :root { ... } } instead.
+
+  Set --illos-ground to the colour behind the illustrations, --illos-ink to the site's text colour and --illos-accent
+  to its accent. Leave out the parts for styles the site does not use.
+*/
+:root {
+  --illos-ground: #ffffff;
+  --illos-ink: #2a2a2a;
+  --illos-accent: #1daf9c;
+  /* Isometric: 0 on a light page, 1 on a dark one */
+  --illos-dark: 0;
+  /* Interface */
+  --illos-if-surface: #f7f7f8;
+  --illos-if-raised: #ffffff;
+  --illos-if-line: #d6d6d9;
+  --illos-if-muted: #9a9aa0;
+  --illos-if-bar: #e6e6e8;
+  --illos-if-cursor: #ffffff;
+  --illos-if-cursor-edge: #2a2a2a;
+  --illos-if-shadow: #2a2a2a;
+  /* HUD */
+  --illos-line: #7a7a7a;
+  --illos-faint: #dadadc;
+  --illos-accent-dim: #84ebdd;
+  --illos-alert: #d02533;
+  /* Shader: four steps of the accent, the boxes and the brightest point */
+  --illos-ramp-1: #16645a;
+  --illos-ramp-2: #1daf9c;
+  --illos-ramp-3: #3fdec9;
+  --illos-ramp-4: #c2f5ee;
+  --illos-mark: #178c7d;
+  --illos-spark: #0b463e;
+}
+
+.dark {
+  --illos-ground: #101112;
+  --illos-ink: #dadadc;
+  --illos-accent: #3fdec9;
+  --illos-dark: 1;
+  --illos-if-surface: #1a1b1d;
+  --illos-if-raised: #1f2023;
+  --illos-if-line: #34363b;
+  --illos-if-muted: #7c7d84;
+  --illos-if-bar: #2a2b2f;
+  --illos-if-cursor: #e9e9ea;
+  --illos-if-cursor-edge: #101112;
+  --illos-if-shadow: #101112;
+  --illos-line: #8a8a8a;
+  --illos-faint: #2a2a2a;
+  --illos-accent-dim: #178c7d;
+  --illos-alert: #fb3748;
+  --illos-ramp-1: #84ebdd;
+  --illos-ramp-2: #3fdec9;
+  --illos-ramp-3: #1daf9c;
+  --illos-ramp-4: #1a7569;
+  --illos-mark: #3fdec9;
+  --illos-spark: #ffffff;
+}
