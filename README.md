@@ -4,7 +4,7 @@
 
 A Claude Code skill for illustrations, also for Cursor, Codex and any agent that reads `SKILL.md` folders. Your coding agent adds animated SVG illustrations to your website or app, in one style across every page. This repo has the free skill and the Illos MCP server.
 
-[Illos.dev](https://illos.dev) makes animated SVG illustrations for product and developer sites, in Shader, HUD, Isometric, Interface and Cybernetics styles, each in light and dark. A free set is free for commercial use, with no account and no credit. Illos Pro adds the full library and skills that draw new illustrations on-style.
+[Illos.dev](https://illos.dev) makes animated SVG illustrations for product and developer sites, in Shader, HUD, Isometric, Interface and Cybernetics styles, each in light and dark. The free ones can be used commercially, with no account and no credit. Lifetime access adds the full library and the skills that make new illustrations in the same style.
 
 ## What it does
 
@@ -13,7 +13,7 @@ Ask your agent for a picture where a page needs one:
 > Add an illustration to the empty notifications screen.
 > Use Illos Isometric illustrations for the feature sections on the home page.
 
-The `illos-library` skill picks one theme for the whole site, finds the illustration that explains each section, and adds it: with one `npx shadcn` command in a React project, or as an SVG file anywhere else.
+The `illos-library` skill picks one style for the whole site, finds the illustration that explains each section, and adds it: with one `npx shadcn` command in a React project, or as an SVG file anywhere else.
 
 ## Install
 
@@ -50,7 +50,7 @@ Cursor (`~/.cursor/mcp.json`):
 
 ## New illustrations in the same style
 
-When the library doesn't have what a page needs, the Illos Pro skills teach your agent a theme's rules, so it can draw new illustrations that match and check each one. They come with [Illos Pro](https://illos.dev/pro).
+When the library doesn't have what a page needs, the [Illos skills](https://illos.dev/skills) teach your agent a style's rules, so it can make new illustrations that match and check each one. They come with [Lifetime access](https://illos.dev/pro).
 
 ## Licence
 

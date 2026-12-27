@@ -1,7 +1,7 @@
 {
   "name": "illos",
   "description": "Your coding agent finds and adds animated SVG illustrations from Illos.dev: hero, feature sections, empty states, docs. A free set, light and dark, no account.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "Naved Alam",
     "url": "https://illos.dev"
